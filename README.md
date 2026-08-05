@@ -70,7 +70,7 @@ After launching the application:
 - If prolonged eye closure is detected, an alarm sound is triggered automatically.
 
 ## Screenshots
-images/Images.png
+![Screenshot](images/Images.png)
 
 
 ## Future Improvements
