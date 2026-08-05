@@ -70,6 +70,8 @@ After launching the application:
 - If prolonged eye closure is detected, an alarm sound is triggered automatically.
 
 ## Screenshots
+![Uploading ChatGPT Image Aug 5, 2026, 07_54_51 PM.png…]()
+
 
 ## Future Improvements
 ## 🚀 Future Improvements
